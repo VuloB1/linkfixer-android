@@ -6,13 +6,15 @@ AuthorWebSite: https://github.com/VuloB1
 SourceCode: https://github.com/VuloB1/linkfixer-android
 IssueTracker: https://github.com/VuloB1/linkfixer-android/issues
 
+AutoName: LinkFixer
+
 RepoType: git
 Repo: https://github.com/VuloB1/linkfixer-android.git
 
 Builds:
   - versionName: '2.1'
     versionCode: 12
-    commit: v2.1
+    commit: 6142fd54a6cedeb311264fb929676f6eda26bff7
     subdir: app
     gradle:
       - yes
