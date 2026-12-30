@@ -67,7 +67,7 @@ Descarga el APK firmado desde [LinkFixer.apk](LinkFixer.apk) (versión 2.1, debu
 
 También está la [última release](https://github.com/VuloB1/linkfixer-android/releases).
 
-Para F-Droid: los textos, el icono y las capturas están en `fastlane/metadata/android/`, y el borrador de la receta y de la solicitud está en `docs/f-droid/`. La solicitud está en revisión: [merge request !65018](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/65018).
+Para F-Droid: los textos, el icono y las capturas están en `fastlane/metadata/android/`, y el borrador de la receta y de la solicitud está en `docs/f-droid/`. La solicitud ([merge request !65018](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/65018)) fue cerrada por antigüedad: F-Droid pide más de 6 meses de mantenimiento público de la app. Se puede reenviar más adelante, cuando la app cumpla ese plazo.
 
 ## Compilar
 
