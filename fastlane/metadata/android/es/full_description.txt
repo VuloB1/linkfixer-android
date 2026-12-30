@@ -1,0 +1,34 @@
+LinkFixer convierte links de redes sociales en links que muestran video y vista previa directo en Discord.
+
+Comparte un post desde X, Instagram, Bluesky, TikTok, Facebook o Reddit, elige LinkFixer y el link se arregla, se copia al portapapeles y una notificación te avisa. La app nunca abre el link y no pide permiso de internet.
+
+<b>Redes compatibles</b>
+<ul>
+<li>X / Twitter: x.com y twitter.com pasan a vxtwitter.com (solo posts, con /status/)</li>
+<li>Instagram: instagram.com pasa a kkinstagram.com (posts y reels)</li>
+<li>Bluesky: bsky.app pasa a fxbsky.app (posts)</li>
+<li>TikTok: tiktok.com pasa a tiktokfix.com, también los links cortos vm. y vt.</li>
+<li>Facebook: facebook.com pasa a embeds.now/facebook.com (reels, videos, share, watch)</li>
+<li>Reddit: reddit.com pasa a vxreddit.com (comments y links de compartir)</li>
+</ul>
+
+Los links de perfil, inicio y búsqueda no se tocan. Tampoco los links que ya están arreglados. El texto alrededor, las mayúsculas y los parámetros se conservan.
+
+<b>Cómo funciona</b>
+<ol>
+<li>Abre un post en la red social y toca Compartir.</li>
+<li>Elige LinkFixer en el menú de apps.</li>
+<li>LinkFixer arregla el link sin abrirse, lo copia y muestra una notificación.</li>
+<li>Pégalo en Discord. El video o la vista previa se ve solo.</li>
+</ol>
+
+También funciona al abrir la app: convierte un link del portapapeles, o manda el resultado al menú de compartir de Android.
+
+<b>Privacidad</b>
+<ul>
+<li>Sin permiso de internet y sin uso de red.</li>
+<li>No guarda links, historial, fechas ni apps de origen.</li>
+<li>Solo guarda el total de links arreglados y cuántos fueron de cada red, en el dispositivo.</li>
+</ul>
+
+Requiere Android 8.0 o superior. Kotlin nativo, sin librerías externas. Licencia MIT.

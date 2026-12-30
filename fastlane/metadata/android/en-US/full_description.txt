@@ -1,0 +1,34 @@
+LinkFixer converts links from social networks into links that show video and previews directly in Discord.
+
+Share a post from X, Instagram, Bluesky, TikTok, Facebook or Reddit, pick LinkFixer, and the link is fixed, copied to the clipboard and confirmed with a notification. The app never opens the link and needs no internet permission.
+
+<b>Supported networks</b>
+<ul>
+<li>X / Twitter: x.com and twitter.com become vxtwitter.com (only posts, with /status/)</li>
+<li>Instagram: instagram.com becomes kkinstagram.com (posts and reels)</li>
+<li>Bluesky: bsky.app becomes fxbsky.app (posts)</li>
+<li>TikTok: tiktok.com becomes tiktokfix.com, plus vm. and vt. short links</li>
+<li>Facebook: facebook.com becomes embeds.now/facebook.com (reels, videos, share, watch)</li>
+<li>Reddit: reddit.com becomes vxreddit.com (comments and share links)</li>
+</ul>
+
+Profile, home and search links are not changed. Links that are already fixed are not changed either. Text around the link, capital letters and parameters are kept.
+
+<b>How it works</b>
+<ol>
+<li>Open a post in the social network app and tap Share.</li>
+<li>Pick LinkFixer in the app menu.</li>
+<li>LinkFixer fixes the link, copies it and shows a notification.</li>
+<li>Paste it in Discord. The video or preview appears.</li>
+</ol>
+
+You can also open the app and convert a link from the clipboard, or send the result back to Android's share menu.
+
+<b>Privacy</b>
+<ul>
+<li>No internet permission and no network use.</li>
+<li>No links, history, dates or source apps are stored.</li>
+<li>Only the total count of fixed links and the count per network are kept on the device.</li>
+</ul>
+
+Requires Android 8.0 or newer. Native Kotlin, no external libraries. MIT license.

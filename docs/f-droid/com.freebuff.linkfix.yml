@@ -1,0 +1,23 @@
+Categories:
+  - Internet
+License: MIT
+AuthorName: VuloB1
+AuthorWebSite: https://github.com/VuloB1
+SourceCode: https://github.com/VuloB1/linkfixer-android
+IssueTracker: https://github.com/VuloB1/linkfixer-android/issues
+
+RepoType: git
+Repo: https://github.com/VuloB1/linkfixer-android.git
+
+Builds:
+  - versionName: '2.1'
+    versionCode: 12
+    commit: v2.1
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '2.1'
+CurrentVersionCode: 12

@@ -1,0 +1,5 @@
+Primera versión pública.
+- Arregla links de X, Instagram, Bluesky, TikTok, Facebook y Reddit.
+- Entrada en el menú Compartir, detección del portapapeles y botón "Compartir en Discord".
+- Contadores por red guardados solo en el dispositivo.
+- Sin permiso de internet.

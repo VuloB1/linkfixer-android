@@ -1,0 +1,1 @@
+Fix social media links so videos play directly in Discord

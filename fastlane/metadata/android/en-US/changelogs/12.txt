@@ -1,0 +1,5 @@
+First public release.
+- Fix links from X, Instagram, Bluesky, TikTok, Facebook and Reddit.
+- Share menu entry, clipboard detection and "Share to Discord" button.
+- Counters per network stored only on the device.
+- No internet permission.

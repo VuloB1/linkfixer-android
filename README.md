@@ -67,6 +67,8 @@ Descarga el APK firmado desde [LinkFixer.apk](LinkFixer.apk) (versión 2.1, debu
 
 También está la [última release](https://github.com/VuloB1/linkfixer-android/releases).
 
+Para F-Droid: los textos, el icono y las capturas están en `fastlane/metadata/android/`, y el borrador de la receta y de la solicitud está en `docs/f-droid/`.
+
 ## Compilar
 
 Requisitos: JDK 17, Android SDK con la plataforma 35 y build-tools 35.0.0. El proyecto trae Gradle Wrapper (Gradle 8.9).
